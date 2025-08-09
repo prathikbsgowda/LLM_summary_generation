@@ -1,0 +1,8 @@
+.env/
+__pycache__/
+*.pyc
+models/
+.doc_cache
+.env
+node_modules/
+"env/" 
